@@ -1,0 +1,43 @@
+prompt for header and siderbar: 
+add a logo before the Aladdin Ai at the top left of sidebar and add a toggle for light/dark theme. make the menu add the drop down menu's font a little bigger and more visible.
+edit the top navbar/header in the main section of the body, current navbar { Aladdin Ai overview Markets Countries }, change this to this { Aladdin Ai // [this should be prominent button to Chat bot] // Overview Metrics Insights News }, then make the search more closer to the left side towards the navbar and the right side icons are good where they are.
+
+
+Components:
+1) starting from the navbar : make the transparent shade of the left side navbar in teal green color and make the icons primary color as teal and when hover over the icon add effect of color change to dark green. also add a zoom in effect on icon only when being hovered.and background should be invisible and only outline should be visible at that moment.
+
+2) Header : at the topbar header when hover over search bar  the color effect should be in teal green. next to it, do the same with the wish to know about button, it should also change into teal when hovered. make the profile background in teal. 
+
+Background:
+1) make the hexagonal overlay as small as the mouse cursor and should be in the most blackest shade.
+
+
+3)BODY ; make all headings {the MUITypography-root.css} of every page should in white color. and also make the other sub heading in the different sections and container in white. 
+make all the KPI cards MuicardContent text headings in white, the MUIbox's cion in purple.
+change every muitable cell head color to teal.make the Muiselect ouline hover effect in teal color.
+and change hover effect color to teal green in all of the pages for MUIcardcontent including MuiPaperCard
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+<script>
+var setVanta = ()=>{
+if (window.VANTA) window.VANTA.GLOBE({
+  el: ".s-page-1 .s-section-1 .s-section",
+  mouseControls: true,
+  touchControls: true,
+  gyroControls: false,
+  minHeight: 200.00,
+  minWidth: 200.00,
+  scale: 1.00,
+  scaleMobile: 1.00,
+  color: 0x77ccbe,
+  color2: 0xcadb60,
+  size: 1.10
+})
+}
+_strk.push(function() {
+  setVanta()
+  window.edit_page.Event.subscribe( "Page.beforeNewOneFadeIn", setVanta )
+})
+</script>
